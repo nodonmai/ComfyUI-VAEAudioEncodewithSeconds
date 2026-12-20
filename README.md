@@ -20,7 +20,7 @@ YuE2's VAE is both encode and decode, so it can actually do music2music diffusio
 
   
 
-This nodes provides that seconds input, and thus a compatible latent.
+This node provides that seconds input, and thus a compatible latent.
 
   
 
