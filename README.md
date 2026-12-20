@@ -2,7 +2,15 @@
 
 A simple node that lets you VAE Encode an audio file, in the latent format expected by music model pipelines (like YuE2) that also expect seconds information.
 
-  
+## Usage
+
+Git clone into your ComfyUI Custom Nodes folder.
+
+```
+git clone https://github.com/nodonmai/ComfyUI-VAEAudioEncodewithSeconds
+```
+
+Restart ComfyUI if already open, or start it as normal.  
 
 Doesn't require any additional dependencies, aside from the ones needed by the music models themselves.
 
