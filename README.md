@@ -35,6 +35,9 @@ It doesn't do anything else aside a VAE Encode.
 
 It also doesn't work on its own with ACE Flash V1, since its VAE doesn't natively have an encoder. Though it might work with third-party encoders, if those don't already have their own encoder nodes.
 
+
+You will also need to provide that seconds info on your own. You can use an audio analyzer node that auto-detects it from your audio input, an Audio Loader node that also outputs duration, or connect a float node and type it manually.
+
 ## Credits
 
 Gemini (whatever model was free like 6+ months ago lol, had this for a while but didn't have a way to upload).
